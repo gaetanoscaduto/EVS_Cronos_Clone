@@ -1,0 +1,12 @@
+# R Markdown helper files (not used by the pages)
+assets/lib/
+*_files/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+
+# Local Claude Code preview config
+.claude/
